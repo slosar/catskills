@@ -1,5 +1,5 @@
 ---
-name: read-arxiv
+name: arxiv-read
 description: Read arXiv papers by downloading and unpacking their LaTeX source instead of scraping the HTML or extracting the PDF. Use this whenever a user points at an arXiv paper in any form — an arxiv.org/abs, /pdf or /html link, an ar5iv or alphaxiv link, a bare identifier like 2401.12345 or astro-ph/0605001, or just a title plus "look this paper up" — and wants it read, summarized, checked, compared against another paper, or wants its equations, tables, derivations, assumptions, numbers or figures extracted. Also use it when a paper has already been fetched as HTML or PDF but the equations, tables or notation matter, since the source is authoritative and the renderings are lossy.
 ---
 
@@ -56,7 +56,7 @@ Use the bundled script; it handles every case below in one shot and caches into
 `/tmp/arxiv/<id>/` so re-reading a paper costs nothing:
 
 ```bash
-python3 ~/.claude/skills/read-arxiv/scripts/fetch_arxiv_source.py <url-or-id>
+python3 ~/.claude/skills/arxiv-read/scripts/fetch_arxiv_source.py <url-or-id>
 # optional: --dest DIR   --flatten /tmp/whole_paper.tex
 ```
 
