@@ -15,6 +15,13 @@ If at any point you are unsure what to write or at what level of detail, stop an
 
 After you have written the text, you should re-read it for the flow. You should also check that it is consistent with the rest of the paper, the abstract and introduction. If you find any inconsistencies, you should ask for further instructions.
 
+
+## Reviewing the paper plan
+
+The user might ask you to review the paper plan. In this you should fine a skeleton paper with perhaps some pieces written, but mostly populated with write macros. If asked to review the paper plan *do not* start working on the macros but instead review if the paper presents a consistent story given whan you know about the investigation that has been done. In the paper we show only a small subset of all sub-investigations that we have done, so the paper is not a complete record of what has been done, but instead a self-contained set of arguments and figures that present a consistent story. You should read the paper, iterate with the user and make changes on the macros (\acite, \awrite, etc) until the user is satistifed that the plan is good. Proceed with executing it (ie. changing macros as discussed below) only after user tells you to do so.
+
+## Macros
+
 The macros are described in sections below.
 
 ## \acite
